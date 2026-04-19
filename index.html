@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitubuch — Builder PM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="site-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-hidden="true">
+    <span class="sidebar-logo">Mitubuch</span>
+    <span class="sidebar-line"></span>
+  </aside>
+
+  <div class="main">
+
+    <!-- TOP NAV -->
+    <nav class="top-nav">
+      <span class="mobile-logo" id="mobile-logo" style="display:none">MITUBUCH</span>
+      <ul class="nav-links">
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Say hi →</a>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Product · Design · Technology</p>
+        <h1 class="hero-title">
+          Building &amp;<br>
+          <span class="blue">Writing</span><br>
+          Things
+        </h1>
+        <p class="hero-body">
+          Tôi là Tung — Builder PM đang xây sản phẩm, viết về trải nghiệm thực chiến, và dùng AI để ship nhanh hơn.
+        </p>
+        <a href="#writing" class="btn">Đọc bài viết →</a>
+      </div>
+
+      <!-- 4-panel geometric grid -->
+      <div class="hero-art">
+
+        <!-- Panel 1: Starburst -->
+        <div class="art-cell">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(80,80)">
+              <line x1="0" y1="-62" x2="0" y2="62" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="-62" y1="0" x2="62" y2="0" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="-44" y1="-44" x2="44" y2="44" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="44" y1="-44" x2="-44" y2="44" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="-58" y1="-24" x2="58" y2="24" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="24" y1="-58" x2="-24" y2="58" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="58" y1="-24" x2="-58" y2="24" stroke="#1A1A1A" stroke-width="2"/>
+              <line x1="-24" y1="-58" x2="24" y2="58" stroke="#1A1A1A" stroke-width="2"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Panel 2: Orange circle + blue half-circle -->
+        <div class="art-cell" style="background:#F5F0E8; flex-direction:column; gap:0; padding:0; overflow:hidden;">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Large orange/red circle top -->
+            <circle cx="80" cy="55" r="48" fill="#E5311D"/>
+            <!-- Blue half-circle bottom -->
+            <path d="M 16 115 A 64 64 0 0 1 144 115 Z" fill="#0038FF"/>
+          </svg>
+        </div>
+
+        <!-- Panel 3: Checkerboard + eye + yellow triangle + starburst -->
+        <div class="art-cell" style="padding:0; overflow:hidden;">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- 4×4 checker (top half) -->
+            <g>
+              <rect x="0"  y="0"  width="40" height="40" fill="#1A1A1A"/>
+              <rect x="40" y="0"  width="40" height="40" fill="#F5F0E8"/>
+              <rect x="80" y="0"  width="40" height="40" fill="#1A1A1A"/>
+              <rect x="120" y="0" width="40" height="40" fill="#F5F0E8"/>
+              <rect x="0"  y="40" width="40" height="40" fill="#F5F0E8"/>
+              <rect x="40" y="40" width="40" height="40" fill="#1A1A1A"/>
+              <rect x="80" y="40" width="40" height="40" fill="#F5F0E8"/>
+              <rect x="120" y="40" width="40" height="40" fill="#1A1A1A"/>
+            </g>
+            <!-- Blue eye shape -->
+            <ellipse cx="55" cy="110" rx="40" ry="28" fill="#0038FF"/>
+            <circle cx="55" cy="110" r="14" fill="#F5F0E8"/>
+            <circle cx="55" cy="110" r="7" fill="#1A1A1A"/>
+            <!-- Yellow triangle bottom-left -->
+            <polygon points="0,160 40,90 80,160" fill="#F5C000"/>
+            <!-- Starburst bottom-right small -->
+            <g transform="translate(130,130)">
+              <line x1="0" y1="-18" x2="0" y2="18" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="-18" y1="0" x2="18" y2="0" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="-13" y1="-13" x2="13" y2="13" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="13" y1="-13" x2="-13" y2="13" stroke="#1A1A1A" stroke-width="1.5"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Panel 4: Pink triangle + starburst + blue square + red triangle -->
+        <div class="art-cell" style="padding:0; overflow:hidden;">
+          <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Pink large triangle -->
+            <polygon points="80,10 155,150 5,150" fill="#F2B8C0"/>
+            <!-- Starburst center -->
+            <g transform="translate(80,90)">
+              <line x1="0" y1="-30" x2="0" y2="30" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="-30" y1="0" x2="30" y2="0" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="-21" y1="-21" x2="21" y2="21" stroke="#1A1A1A" stroke-width="1.5"/>
+              <line x1="21" y1="-21" x2="-21" y2="21" stroke="#1A1A1A" stroke-width="1.5"/>
+            </g>
+            <!-- Blue square -->
+            <rect x="95" y="105" width="50" height="50" fill="#0038FF"/>
+            <!-- Red triangle bottom-left -->
+            <polygon points="0,160 55,100 55,160" fill="#E5311D"/>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══ WRITING ══ -->
+    <section class="writing-section" id="writing">
+      <div class="section-head">
+        <h2>Bài viết mới nhất</h2>
+        <a href="#" class="see-all">Xem tất cả →</a>
+      </div>
+
+      <a href="#" class="post-item">
+        <div>
+          <div class="post-title">Vibe Coding không phải trào lưu — đó là cách tôi ship sản phẩm</div>
+          <div class="post-meta">
+            <span class="tag">Building</span>
+            <span>Claude · AI Studio · Prototype</span>
+          </div>
+        </div>
+        <span class="post-date">Apr 2026</span>
+      </a>
+
+      <a href="#" class="post-item">
+        <div>
+          <div class="post-title">Builder PM là gì và tại sao tôi không muốn chọn một trong hai</div>
+          <div class="post-meta">
+            <span class="tag">Careers</span>
+            <span>Product · Design · Engineering</span>
+          </div>
+        </div>
+        <span class="post-date">Mar 2026</span>
+      </a>
+
+      <a href="#" class="post-item">
+        <div>
+          <div class="post-title">Những thứ tôi đọc trong tháng 3 đã thay đổi cách tôi nghĩ</div>
+          <div class="post-meta">
+            <span class="tag">Reading</span>
+            <span>Book notes · Mental models</span>
+          </div>
+        </div>
+        <span class="post-date">Mar 2026</span>
+      </a>
+    </section>
+
+    <!-- ══ SECTION: About (art left, text right) ══ -->
+    <section class="alt-section" id="about">
+      <div class="alt-art">
+        <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Striped flag-like shapes (earlydog section 1 art) -->
+          <rect x="20" y="50"  width="240" height="48" fill="#E5311D"/>
+          <rect x="20" y="108" width="240" height="48" fill="#F5C000"/>
+          <rect x="20" y="166" width="240" height="48" fill="#0038FF"/>
+          <!-- Outline triangle on top -->
+          <polygon points="140,20 260,230 20,230" stroke="#1A1A1A" stroke-width="2.5" fill="none"/>
+          <!-- Second smaller outline -->
+          <polygon points="140,50 230,210 50,210" stroke="#1A1A1A" stroke-width="1.5" fill="none"/>
+        </svg>
+      </div>
+      <div class="alt-content">
+        <p class="alt-eyebrow">About me</p>
+        <h2 class="alt-title">PM mà vẫn<br>tự tay build</h2>
+        <p class="alt-body">
+          Tôi làm product nhưng không thể ngừng tự code và design. Tôi đứng giữa spec sheet và terminal — và thích cả hai.
+        </p>
+        <a href="#" class="btn">Biết thêm về tôi →</a>
+      </div>
+    </section>
+
+    <!-- ══ SECTION: Work (text left, art right) ══ -->
+    <section class="alt-section rev" id="work">
+      <div class="alt-content">
+        <p class="alt-eyebrow">Work & Projects</p>
+        <h2 class="alt-title">Những thứ<br>đang build</h2>
+        <p class="alt-body">
+          Từ sản phẩm doanh nghiệp đến side project. Dùng AI để prototype nhanh, sau đó ship — không chờ perfect.
+        </p>
+        <a href="#" class="btn">Xem projects →</a>
+      </div>
+      <div class="alt-art">
+        <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Two D-shapes (half circles) facing each other (earlydog section 2 art) -->
+          <path d="M 70 80 A 70 70 0 0 1 70 220" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+          <path d="M 210 80 A 70 70 0 0 0 210 220" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+          <!-- Yellow fill half-circle left -->
+          <path d="M 70 110 A 40 40 0 0 1 70 190 Z" fill="#F5C000"/>
+          <!-- Pink fill half-circle right -->
+          <path d="M 210 110 A 40 40 0 0 0 210 190 Z" fill="#F2B8C0"/>
+          <!-- Triangle outline center -->
+          <polygon points="140,60 220,220 60,220" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+          <!-- Blue square -->
+          <rect x="112" y="175" width="56" height="50" fill="#0038FF"/>
+          <!-- Starburst top right -->
+          <g transform="translate(230,55)">
+            <line x1="0" y1="-20" x2="0" y2="20" stroke="#1A1A1A" stroke-width="1.5"/>
+            <line x1="-20" y1="0" x2="20" y2="0" stroke="#1A1A1A" stroke-width="1.5"/>
+            <line x1="-14" y1="-14" x2="14" y2="14" stroke="#1A1A1A" stroke-width="1.5"/>
+            <line x1="14" y1="-14" x2="-14" y2="14" stroke="#1A1A1A" stroke-width="1.5"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ══ SECTION: Approach (art left, text right) ══ -->
+    <section class="alt-section">
+      <div class="alt-art">
+        <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Yellow square -->
+          <rect x="30" y="30" width="100" height="100" fill="#F5C000"/>
+          <!-- Outline square -->
+          <rect x="50" y="50" width="100" height="100" stroke="#1A1A1A" stroke-width="2" fill="none"/>
+          <!-- Blue large half circle right -->
+          <path d="M 150 80 A 80 80 0 0 1 150 240" fill="#0038FF"/>
+          <!-- Starburst -->
+          <g transform="translate(80,210)">
+            <line x1="0" y1="-28" x2="0" y2="28" stroke="#1A1A1A" stroke-width="2"/>
+            <line x1="-28" y1="0" x2="28" y2="0" stroke="#1A1A1A" stroke-width="2"/>
+            <line x1="-20" y1="-20" x2="20" y2="20" stroke="#1A1A1A" stroke-width="2"/>
+            <line x1="20" y1="-20" x2="-20" y2="20" stroke="#1A1A1A" stroke-width="2"/>
+          </g>
+          <!-- Red triangle accent -->
+          <polygon points="220,30 260,100 180,100" fill="#E5311D"/>
+        </svg>
+      </div>
+      <div class="alt-content">
+        <p class="alt-eyebrow">How I work</p>
+        <h2 class="alt-title">AI-first,<br>ship-first</h2>
+        <p class="alt-body">
+          Tôi dùng Claude và Google AI Studio để prototype trong vài giờ thay vì vài tuần. Vibe Coding không phải ai cũng dám nhảy vào.
+        </p>
+        <a href="#writing" class="btn">Đọc về cách tôi làm →</a>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER CTA ══ -->
+    <div class="footer-cta-bar" id="contact">
+      <h2>Tôi là <span class="blue">Mitubuch</span><br>Builder PM.</h2>
+      <a href="mailto:hello@mitubuch.com" class="btn">Say hi →</a>
+    </div>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <div class="footer-bottom-row">
+        <ul class="footer-nav">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Writing</a></li>
+          <li><a href="#">Work</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <span class="footer-copy">© 2026 Mitubuch · Built with Claude</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+  const mobileLogo = document.getElementById('mobile-logo');
+  function checkMobile() {
+    mobileLogo.style.display = window.innerWidth <= 768 ? 'block' : 'none';
+  }
+  checkMobile();
+  window.addEventListener('resize', checkMobile);
+</script>
+
+</body>
+</html>
