@@ -1,0 +1,150 @@
+.post-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--py-lg) var(--px);
+}
+
+/* ── HEADER ── */
+.post-header {
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 3rem;
+}
+
+.post-back {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 2rem;
+  transition: color .15s;
+}
+
+.post-back:hover {
+  color: var(--text);
+}
+
+.post-topic {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.post-title {
+  font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.025em;
+  margin-bottom: 1.25rem;
+}
+
+.post-meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ── PROSE ── */
+.post-body {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+.post-body p {
+  margin-bottom: 1.5rem;
+}
+
+.post-body h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+}
+
+.post-body h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: .75rem;
+}
+
+.post-body ul,
+.post-body ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.post-body li {
+  margin-bottom: .5rem;
+}
+
+.post-body strong {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.post-body a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.post-body a:hover {
+  opacity: .75;
+}
+
+.post-body blockquote {
+  border-left: 3px solid var(--border);
+  padding-left: 1.25rem;
+  margin: 2rem 0;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.post-body code {
+  font-family: 'Courier New', monospace;
+  font-size: .9em;
+  background: var(--border);
+  padding: .15em .4em;
+}
+
+.post-body pre {
+  background: var(--text);
+  color: var(--bg);
+  padding: 1.5rem;
+  margin: 2rem 0;
+  overflow-x: auto;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.post-body pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+/* ── FOOTER ── */
+.post-footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 768px) {
+  .post-page {
+    padding: 2.5rem var(--px);
+  }
+
+  .post-body h2 {
+    margin-top: 2rem;
+  }
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Mitubuch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+<div class="site-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" aria-hidden="true">
+    <span class="sidebar-logo">Mitubuch</span>
+    <span class="sidebar-line"></span>
+  </aside>
+
+  <div class="main">
+
+    <!-- TOP NAV -->
+    <nav class="top-nav">
+      <span class="mobile-logo" id="mobile-logo" style="display:none">MITUBUCH</span>
+      <ul class="nav-links">
+        <li><a href="index.html#writing">Writing</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="about.html" class="nav-active">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="nav-cta">Say hi →</a>
+    </nav>
+
+    <!-- ══ ABOUT CONTENT ══ -->
+    <main class="about-main">
+
+      <p class="about-label">About</p>
+
+      <div class="about-body">
+
+        <section class="about-intro">
+          <p>Tôi là <strong>Tung Bui</strong> — hay còn gọi là Mitubuch. Tôi làm product, nhưng không thể ngừng tự tay build và design.</p>
+          <p>Tôi đứng giữa spec sheet và terminal — và thấy mình thích cả hai hơn là phải chọn một.</p>
+        </section>
+
+        <section class="about-section">
+          <p class="about-section-label">Đang làm gì</p>
+          <ul class="about-list">
+            <li>Build personal blog này từ đầu với static HTML/CSS, sau đó migrate sang Next.js</li>
+            <li>Vibe Coding — dùng Claude và AI Studio để prototype sản phẩm trong vài giờ thay vì vài tuần</li>
+            <li>Viết về những gì tôi học được khi vừa làm PM vừa tự tay build</li>
+          </ul>
+        </section>
+
+        <section class="about-section">
+          <p class="about-section-label">Những thứ tôi tin</p>
+          <ul class="about-list">
+            <li>Người làm product giỏi nhất là người hiểu cả user lẫn cách hệ thống vận hành</li>
+            <li>Ship nhanh rồi học — không chờ perfect mới bắt đầu</li>
+            <li>AI không thay thế judgment — nó giúp bạn thực thi judgment nhanh hơn</li>
+            <li>Design tốt không cần giải thích, code tốt không cần comment dài</li>
+            <li>Context quan trọng hơn process</li>
+          </ul>
+        </section>
+
+        <section class="about-section">
+          <p class="about-section-label">Nền tảng</p>
+          <p class="about-prose">Tôi bắt đầu từ việc làm việc với các sản phẩm công nghệ tại Việt Nam, đi qua nhiều vai trò từ phân tích đến product. Điểm chung là luôn muốn tự tay làm thay vì chỉ viết spec rồi chờ.</p>
+        </section>
+
+        <section class="about-links">
+          <p class="about-section-label">Tìm tôi ở đây</p>
+          <div class="about-link-row">
+            <a href="https://github.com/tungzhiwork-hash" class="about-link" target="_blank" rel="noopener">GitHub →</a>
+            <a href="mailto:tungzhi.work@gmail.com" class="about-link">Email →</a>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- ══ FOOTER ══ -->
+    <footer>
+      <div class="footer-bottom-row">
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#writing">Writing</a></li>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <span class="footer-copy">© 2026 Mitubuch · Built with Claude</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+  const mobileLogo = document.getElementById('mobile-logo');
+  function checkMobile() {
+    mobileLogo.style.display = window.innerWidth <= 768 ? 'block' : 'none';
+  }
+  checkMobile();
+  window.addEventListener('resize', checkMobile);
+</script>
+
+</body>
+</html>
